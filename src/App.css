@@ -1,0 +1,178 @@
+/* Layout for the full-screen app container. */
+.app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Ensure the canvas mount fills the viewport. */
+.canvas-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* Remove default canvas inline spacing. */
+.canvas-container canvas {
+  display: block;
+}
+
+/* Position the heads-up display overlay. */
+.hud {
+  position: absolute;
+  z-index: 2;
+  top: 24px;
+  left: 24px;
+  color: #e6f1ff;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.6);
+  pointer-events: auto;
+  max-width: 280px;
+}
+
+/* Style the header typography. */
+.hud h1 {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+}
+
+/* Stack the title and subtitle text. */
+.hud-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+/* Subtle subtitle styling for context. */
+.hud-subtitle {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+/* Layout for the auth panel. */
+.auth-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(8, 14, 26, 0.7);
+  border: 1px solid rgba(120, 160, 220, 0.25);
+  backdrop-filter: blur(8px);
+  margin-bottom: 16px;
+}
+
+/* Title styling for the auth panel. */
+.auth-title {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+/* Arrange input and button for auth actions. */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Style the auth input field. */
+.auth-input {
+  appearance: none;
+  background: rgba(10, 18, 34, 0.8);
+  color: #e6f1ff;
+  border: 1px solid rgba(110, 150, 210, 0.4);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.9rem;
+}
+
+/* Style the auth action button. */
+.auth-button {
+  appearance: none;
+  border: 1px solid rgba(110, 150, 210, 0.5);
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: rgba(90, 150, 255, 0.25);
+  color: #e6f1ff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* Dim disabled auth actions. */
+.auth-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Layout for logged-in session display. */
+.auth-session {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Style the logged-in email display. */
+.auth-email {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  word-break: break-word;
+}
+
+/* Style status messages for auth actions. */
+.auth-status {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+/* Panel styling for the menu controls. */
+.hud-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(4, 8, 18, 0.7);
+  border: 1px solid rgba(120, 160, 220, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+/* Label styling for menu fields. */
+.hud-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+/* Select styling that matches the HUD theme. */
+.hud-select {
+  appearance: none;
+  background: rgba(10, 18, 34, 0.8);
+  color: #e6f1ff;
+  border: 1px solid rgba(110, 150, 210, 0.4);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.95rem;
+}
+
+/* Metadata row for atomic number. */
+.hud-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* Label styling for metadata keys. */
+.hud-meta-label {
+  opacity: 0.7;
+}
+
+/* Emphasize the atomic number value. */
+.hud-meta-value {
+  font-weight: 600;
+}

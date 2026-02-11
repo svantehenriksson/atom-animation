@@ -1,0 +1,11 @@
+Write clean, modular software. If possible, put functionality in:
+- separate files; or
+- separate functions
+
+Separate file if possible to do a clean import.
+
+Separate function if file would require sending props or other difficult stuff like code duplication.
+
+Always ask first if anything is unclear. Only execute if you're over 90% sure.
+
+Put inline comments before every block in the code to explain what it does.
